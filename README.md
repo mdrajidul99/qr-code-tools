@@ -19,7 +19,7 @@ A modern, fast, and 100% client-side QR Code and Barcode utility suite developed
 
 ## 🌐 Official Ecosystem & Links
 
-- **Web App (Live):** [https://qr-code-tools.2bd.net/](https://qr-code-tools.2bd.net/)
+- **Web App (Live):** [https://qr-code-tools.2bd.net/](https://www.qr-code-tools.iceiy.com/)
 - **CodeGuard (Code Protection Utility):** [https://code-guard.2bd.net/](https://code-guard.2bd.net/)
 - **Official App Store & Blog:** [https://mrs-engineersbd.blogspot.com/](https://mrs-engineersbd.blogspot.com/)
 - **YouTube Tutorials:** [https://youtube.com/@mrs-engineersbd](https://youtube.com/@mrs-engineersbd)
