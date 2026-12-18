@@ -18,7 +18,6 @@ import {
   ArrowRight,
   Globe,
   Sliders,
-  Sparkles,
 } from 'lucide-react';
 
 interface HomePageProps {
@@ -136,10 +135,6 @@ export const HomePage: React.FC<HomePageProps> = ({ setActivePage }) => {
     <div className="space-y-16 py-8">
       {/* Hero Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-6 pb-4">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-6">
-          <Sparkles className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-          <span>100% Free · No Registration · Instant Browser Generation</span>
-        </div>
 
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-neutral-900 dark:text-white max-w-4xl mx-auto leading-tight sm:leading-tight">
           Create, Customize & Scan QR Codes and Barcodes Easily

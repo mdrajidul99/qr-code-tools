@@ -1,6 +1,6 @@
 # QR Code Tools – Online QR & Barcode Toolkit
 
-[![Live Site](https://img.shields.io/badge/Live_Site-QR_Code_Tools-0066ff?style=flat-square)](https://qr-code-tools.2bd.net/)
+[![Live Site](https://img.shields.io/badge/Live_Site-QR_Code_Tools-0066ff?style=flat-square)](https://www.qr-code-tools.2bd.net/)
 [![Official Ecosystem](https://img.shields.io/badge/Brand-MRS_Engineers_BD-0ea5e9?style=flat-square)](https://mrs-engineersbd.blogspot.com/)
 
 A modern, fast, and 100% client-side QR Code and Barcode utility suite developed and maintained by **[MRS Engineers BD](https://mrs-engineersbd.blogspot.com/)**. 
@@ -19,7 +19,7 @@ A modern, fast, and 100% client-side QR Code and Barcode utility suite developed
 
 ## 🌐 Official Ecosystem & Links
 
-- **Web App (Live):** [https://qr-code-tools.2bd.net/](https://www.qr-code-tools.iceiy.com/)
+- **Web App (Live):** [https://www.qr-code-tools.2bd.net/](https://www.qr-code-tools.2bd.net/)
 - **CodeGuard (Code Protection Utility):** [https://code-guard.2bd.net/](https://code-guard.2bd.net/)
 - **Official App Store & Blog:** [https://mrs-engineersbd.blogspot.com/](https://mrs-engineersbd.blogspot.com/)
 - **YouTube Tutorials:** [https://youtube.com/@mrs-engineersbd](https://youtube.com/@mrs-engineersbd)
