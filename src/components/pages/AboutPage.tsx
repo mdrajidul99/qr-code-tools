@@ -95,7 +95,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setActivePage, onBack }) =
           </p>
           <div className="flex flex-wrap gap-3 pt-1">
             <a
-              href="https://mrs-engineersbd.blogspot.com/"
+              href="https://www.mrsengbd.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-300 border border-blue-200 dark:border-blue-800 hover:bg-blue-100 dark:hover:bg-blue-900/60 text-xs font-medium transition-colors"
@@ -104,7 +104,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setActivePage, onBack }) =
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
             <a
-              href="https://code-guard.2bd.net/"
+              href="https://code-guard.mrsengbd.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-neutral-100 dark:bg-neutral-800 text-neutral-800 dark:text-neutral-200 border border-neutral-200 dark:border-neutral-700 hover:bg-neutral-200 dark:hover:bg-neutral-700 text-xs font-medium transition-colors"

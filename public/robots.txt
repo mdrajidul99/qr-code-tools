@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.qr-code-tools.2bd.net/sitemap.xml
+Sitemap: https://qr-code-tools.mrsengbd.com/sitemap.xml

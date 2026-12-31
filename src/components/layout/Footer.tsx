@@ -22,11 +22,11 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage }) => {
   const ecosystemLinks = [
     {
       label: 'Official Website & App Hub',
-      href: 'https://mrs-engineersbd.blogspot.com/',
+      href: 'https://www.mrsengbd.com/',
     },
     {
       label: 'CodeGuard',
-      href: 'https://code-guard.2bd.net/',
+      href: 'https://code-guard.mrsengbd.com/',
     },
     {
       label: 'YouTube',
@@ -172,7 +172,7 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage }) => {
               <p className="text-neutral-700 dark:text-neutral-300">
                 Developed &amp; Maintained by{' '}
                 <a
-                  href="https://mrs-engineersbd.blogspot.com/"
+                  href="https://www.mrsengbd.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-semibold text-blue-600 dark:text-blue-400 hover:underline"
