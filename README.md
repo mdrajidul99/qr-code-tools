@@ -32,7 +32,7 @@ A modern, fast, and 100% client-side QR Code and Barcode utility suite developed
 
 - **Developer:** Md Rajidul Sarkar
 - **Brand:** MRS Engineers BD
-- **Contact Email:** mrs.engineers.bd26@gmail.com
+- **Contact Email:** support@mrsengbd.com
 - **Location:** Sadullapur, Gaibandha, Rangpur Division, Bangladesh
 
 © 2026 MRS Engineers BD. All rights reserved.

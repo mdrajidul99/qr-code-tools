@@ -116,10 +116,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setActivePage, onBack }) =
           <p>
             <strong>Contact Email:</strong>{' '}
             <a
-              href="mailto:mrs.engineers.bd26@gmail.com"
+              href="mailto:support@mrsengbd.com"
               className="text-blue-600 dark:text-blue-400 hover:underline"
             >
-              mrs.engineers.bd26@gmail.com
+              support@mrsengbd.com
             </a>
           </p>
           <p>

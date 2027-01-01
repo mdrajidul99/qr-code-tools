@@ -11,7 +11,7 @@ interface ContactPageProps {
 export const ContactPage: React.FC<ContactPageProps> = ({ onNotify, onBack }) => {
   const [subject, setSubject] = useState('');
   const [message, setMessage] = useState('');
-  const emailAddress = 'mrs.engineers.bd26@gmail.com';
+  const emailAddress = 'support@mrsengbd.com';
 
   const handleCopyEmail = async () => {
     const ok = await copyTextToClipboard(emailAddress);

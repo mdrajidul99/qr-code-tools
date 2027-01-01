@@ -199,11 +199,11 @@ export const Footer: React.FC<FooterProps> = ({ setActivePage }) => {
 
               <div className="pt-1">
                 <a
-                  href="mailto:mrs.engineers.bd26@gmail.com"
+                  href="mailto:support@mrsengbd.com"
                   className="inline-flex items-center gap-1.5 text-blue-600 dark:text-blue-400 hover:underline break-all"
                 >
                   <Mail className="w-3.5 h-3.5 shrink-0" />
-                  <span>mrs.engineers.bd26@gmail.com</span>
+                  <span>support@mrsengbd.com</span>
                 </a>
               </div>
             </div>

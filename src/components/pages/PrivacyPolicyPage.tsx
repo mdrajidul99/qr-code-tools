@@ -121,8 +121,8 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({ onBack }) 
             <p><strong>Developer:</strong> MRS Engineers BD</p>
             <p>
               <strong>Email:</strong>{' '}
-              <a href="mailto:mrs.engineers.bd26@gmail.com" className="text-blue-600 dark:text-blue-400 hover:underline">
-                mrs.engineers.bd26@gmail.com
+              <a href="mailto:support@mrsengbd.com" className="text-blue-600 dark:text-blue-400 hover:underline">
+                support@mrsengbd.com
               </a>
             </p>
           </div>
